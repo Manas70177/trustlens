@@ -93,7 +93,7 @@ def render_nav():
             st.session_state.page = "methodology"
             st.rerun()
     with cols[3]:
-        st.caption("[GitHub](https://github.com/)")
+        st.caption("[GitHub](https://github.com/Manas70177/trustlens)")
 
 
 def render_home():
