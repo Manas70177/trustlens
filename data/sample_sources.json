@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://example.com",
+    "name": "Official site",
+    "snippet": "Founded in 2012, example.com provides evidence-based research tools.",
+    "source_type": "official",
+    "retrieved_at": "2026-09-22T00:00:00+00:00"
+  },
+  {
+    "url": "https://directory.example/listing/example",
+    "name": "Directory A",
+    "snippet": "Example.com, established 2014, listed under research tools.",
+    "source_type": "independent_directory",
+    "retrieved_at": "2026-09-22T00:00:00+00:00"
+  },
+  {
+    "url": "https://news.example/article/123",
+    "name": "Article B",
+    "snippet": "Example.com launched in 2012 as a small research project.",
+    "source_type": "reputable_publication",
+    "retrieved_at": "2026-09-22T00:00:00+00:00"
+  }
+]

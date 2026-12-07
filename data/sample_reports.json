@@ -1,0 +1,20 @@
+{
+  "url": "https://example.com",
+  "domain": "example.com",
+  "overall_score": 78,
+  "dimensions": {
+    "Identity": 94,
+    "Evidence": 84,
+    "Consistency": 72,
+    "Recency": 88,
+    "Source quality": 80
+  },
+  "findings": [
+    {"status": "supported", "text": "Business identity appears consistently across most sources."},
+    {"status": "warning", "text": "Opening hours differ between two sources."},
+    {"status": "warning", "text": "Several pages appear to reproduce the same claim."}
+  ],
+  "total_sources": 14,
+  "independent_sources": 9,
+  "conflict_count": 2
+}
