@@ -1,6 +1,7 @@
 # TrustLens
 
 > Before you trust it, check the evidence.
+>**Live demo:** https://your-app-name.streamlit.app
 
 TrustLens is an evidence-driven trust analysis layer that helps people
 evaluate online information by showing the evidence, source
